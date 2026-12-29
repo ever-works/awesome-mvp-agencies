@@ -6,7 +6,7 @@ A curated directory of agencies and studios that build minimum viable products f
 
 - [AI Product Studios (11)](#ai-product-studios)
 - [Design-Led Product Studios (15)](#design-led-product-studios)
-- [Mobile App Studios (13)](#mobile-app-studios)
+- [Mobile App Studios (14)](#mobile-app-studios)
 - [MVP Development Agencies (50)](#mvp-development-agencies)
 - [No-Code MVP Studios (4)](#no-code-mvp-studios)
 - [Venture Studios & Product Partners (10)](#venture-studios--product-partners)
@@ -53,6 +53,7 @@ A curated directory of agencies and studios that build minimum viable products f
 - [Dogtown Media](https://www.dogtownmedia.com/) - Mobile agency creating tailored apps for iPhone and Android devices for startup and enterprise clients, with a base in the Los Angeles area. ([Read more](/details/dogtown-media.md)) `North America` `Mobile`
 - [Flywheel Studio](https://flywheel.so/) - App development studio for founders that plans user acquisition and then designs, builds and launches the app. ([Read more](/details/flywheel-studio.md)) `North America` `Mobile` `No-Code`
 - [GeekyAnts](https://geekyants.com/) - Digital product engineering company building mobile and web products, with MVP work on its site. ([Read more](/details/geekyants.md)) `Asia` `Mobile` `Web`
+- [Grumsen Development](https://grumsendev.dk/) - Software studio in Esbjerg, Denmark that designs, develops and launches iOS and Android apps and builds React and Next.js websites. ([Read more](/details/grumsen-development.md)) `Mobile` `Web` `Europe`
 - [Hyperlink InfoSystem](https://www.hyperlinkinfosystem.com/) - App development company with offices in the USA, India and UAE that also mentions startup clients. ([Read more](/details/hyperlink-infosystem.md)) `Mobile`
 - [Nomtek](https://www.nomtek.com/) - Software agency with a portfolio of mobile, AR/VR and AI applications. ([Read more](/details/nomtek.md)) `Europe` `Mobile` `AI`
 - [Spectiv](https://www.spectivmedia.co/) - Design, development and marketing studio in Dubai that designs and builds iOS and Android apps and websites at fixed prices from $4,990. It also finishes apps started with AI coding tools, from a $299 audit. ([Read more](/details/spectiv.md)) `Mobile` `Web` `Design`
